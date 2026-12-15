@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#111111">
+    <title>GM Smart Business Card</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding: 24px;
+            background: #101010;
+            color: #ffffff;
+            font-family: "Microsoft JhengHei", Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 420px;
+            padding: 32px 24px;
+            background: #1c1c1c;
+            border: 1px solid #333333;
+            border-radius: 24px;
+            text-align: center;
+        }
+
+        .brand {
+            color: #b9a17a;
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            margin-bottom: 24px;
+        }
+
+        .avatar {
+            width: 110px;
+            height: 110px;
+            margin: 0 auto 20px;
+            border: 2px solid #b9a17a;
+            border-radius: 50%;
+            background: #333333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+        }
+
+        h1 {
+            margin: 10px 0;
+            font-size: 30px;
+            letter-spacing: 4px;
+        }
+
+        .english-name {
+            color: #cccccc;
+            font-size: 16px;
+            letter-spacing: 3px;
+        }
+
+        .position {
+            margin: 14px 0;
+            color: #b9a17a;
+            font-size: 18px;
+        }
+
+        .company {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #aaaaaa;
+        }
+
+        .divider {
+            height: 1px;
+            background: #444444;
+            margin: 24px 0;
+        }
+
+        .button {
+            display: block;
+            width: 100%;
+            margin: 12px 0;
+            padding: 15px;
+            border: 1px solid #444444;
+            border-radius: 12px;
+            background: #292929;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 15px;
+            font-family: inherit;
+            cursor: pointer;
+        }
+
+        .button:hover {
+            background: #3a3a3a;
+        }
+
+        .primary {
+            background: #b9a17a;
+            color: #111111;
+            border: none;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 28px;
+            font-size: 11px;
+            line-height: 1.8;
+            color: #888888;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="card">
+
+        <div class="brand">GM</div>
+
+        <div class="avatar">VL</div>
+
+        <h1>林健富</h1>
+
+        <div class="english-name">
+            VANCE LIN
+        </div>
+
+        <div class="position">
+            客服主任
+        </div>
+
+        <div class="company">
+            巨匠建設事業開發股份有限公司
+        </div>
+
+        <div class="divider"></div>
+
+        <button class="button primary"
+            onclick="previewNotice()">
+            儲存聯絡人
+        </button>
+
+        <button class="button"
+            onclick="previewNotice()">
+            撥打行動電話
+        </button>
+
+        <button class="button"
+            onclick="previewNotice()">
+            撥打公司電話
+        </button>
+
+        <button class="button"
+            onclick="previewNotice()">
+            LINE 聯絡
+        </button>
+
+        <a class="button"
+           href="https://www.g-m.com.tw/"
+           target="_blank"
+           rel="noopener noreferrer">
+            公司官方網站
+        </a>
+
+        <button class="button"
+            onclick="previewNotice()">
+            公司位置導航
+        </button>
+
+        <button class="button"
+            onclick="shareCard()">
+            分享智慧名片
+        </button>
+
+        <div class="footer">
+            GM SMART BUSINESS CARD<br>
+            FOLOTOY AI PASSPORT<br>
+            V0.1 PROTOTYPE
+        </div>
+
+    </main>
+
+    <script>
+        function previewNotice() {
+            alert("此功能將於正式版本啟用。");
+        }
+
+        async function shareCard() {
+            try {
+                if (navigator.share) {
+                    await navigator.share({
+                        title: document.title,
+                        url: window.location.href
+                    });
+                } else if (navigator.clipboard) {
+                    await navigator.clipboard.writeText(
+                        window.location.href
+                    );
+                    alert("名片網址已複製。");
+                } else {
+                    prompt("請複製名片網址：",
+                        window.location.href);
+                }
+            } catch (error) {
+                if (error.name !== "AbortError") {
+                    prompt("請複製名片網址：",
+                        window.location.href);
+                }
+            }
+        }
+    </script>
+
+</body>
+</html>
