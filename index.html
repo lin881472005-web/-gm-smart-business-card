@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
     <meta name="theme-color" content="#111111">
-    <title>GM Smart Business Card</title>
+
+    <title>GM Smart Business Card | VANCE LIN</title>
 
     <style>
         * {
@@ -20,6 +21,7 @@
             color: #ffffff;
             font-family: "Microsoft JhengHei", Arial, sans-serif;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
         }
@@ -95,9 +97,11 @@
             background: #292929;
             color: #ffffff;
             text-decoration: none;
+            text-align: center;
             font-size: 15px;
             font-family: inherit;
             cursor: pointer;
+            transition: background 0.2s;
         }
 
         .button:hover {
@@ -111,12 +115,36 @@
             font-weight: bold;
         }
 
+        .primary:hover {
+            background: #cbb58e;
+        }
+
         .footer {
+            width: 100%;
             margin-top: 28px;
+            padding-top: 20px;
+            border-top: 1px solid #333333;
+            text-align: center;
             font-size: 11px;
             line-height: 1.8;
             color: #888888;
             letter-spacing: 1px;
+        }
+
+        .version {
+            margin-top: 8px;
+            font-size: 10px;
+            color: #777777;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 16px;
+            }
+
+            .card {
+                padding: 24px 20px;
+            }
         }
     </style>
 </head>
@@ -146,78 +174,101 @@
         <div class="divider"></div>
 
         <a class="button primary"
-   href="./vcard/vance-lin.vcf">
-    儲存聯絡人
-</a>
+           href="./vcard/vance-lin.vcf">
+            儲存聯絡人
+        </a>
 
-<a class="button"
-   href="tel:+886978562729">
-    撥打行動電話
-</a>
+        <a class="button"
+           href="tel:+886978562729">
+            撥打行動電話
+        </a>
 
-<a class="button"
-   href="tel:+88647521127">
-    撥打公司電話
-</a>
+        <a class="button"
+           href="tel:+88647521127">
+            撥打公司電話
+        </a>
 
-<a class="button"
-   href="https://line.me/ti/p/~lin881472005"
-   target="_blank"
-   rel="noopener noreferrer">
-    LINE 聯絡
-</a>
+        <a class="button"
+           href="https://line.me/ti/p/~lin881472005"
+           target="_blank"
+           rel="noopener noreferrer">
+            LINE 聯絡
+        </a>
 
-<a class="button"
-   href="https://www.g-m.com.tw/"
-   target="_blank"
-   rel="noopener noreferrer">
-    公司官方網站
-</a>
+        <a class="button"
+           href="https://www.g-m.com.tw/"
+           target="_blank"
+           rel="noopener noreferrer">
+            公司官方網站
+        </a>
 
-<a class="button"
-   href="https://www.google.com/maps/search/?api=1&amp;query=彰化縣彰化市彰鹿路四巷1號"
-   target="_blank"
-   rel="noopener noreferrer">
-    公司位置導航
-</a>
+        <a class="button"
+           href="https://www.google.com/maps/search/?api=1&amp;query=彰化縣彰化市彰鹿路四巷1號"
+           target="_blank"
+           rel="noopener noreferrer">
+            公司位置導航
+        </a>
 
-<button class="button"
-        onclick="shareCard()">
-    分享智慧名片
-</button>
+        <button class="button"
+                type="button"
+                onclick="shareCard()">
+            分享智慧名片
+        </button>
+
+        <footer class="footer">
+
+            GM SMART BUSINESS CARD<br>
+
+            FOLOTOY AI PASSPORT
+
+            <div class="version">
+                V0.2.1 BUG FIX
+            </div>
+
+        </footer>
 
     </main>
 
     <script>
-        function previewNotice() {
-            alert("此功能將於正式版本啟用。");
-        }
-
         async function shareCard() {
+
+            const cardUrl =
+                window.location.origin +
+                window.location.pathname;
+
             try {
+
                 if (navigator.share) {
+
                     await navigator.share({
-                        title: document.title,
-                        url: window.location.href
+                        title: "林健富 VANCE LIN｜巨匠建設",
+                        text: "巨匠建設客服主任智慧名片",
+                        url: cardUrl
                     });
+
                 } else if (navigator.clipboard) {
-                    await navigator.clipboard.writeText(
-                        window.location.href
-                    );
+
+                    await navigator.clipboard.writeText(cardUrl);
+
                     alert("名片網址已複製。");
+
                 } else {
-                    prompt("請複製名片網址：",
-                        window.location.href);
+
+                    prompt("請複製名片網址：", cardUrl);
+
                 }
+
             } catch (error) {
+
                 if (error.name !== "AbortError") {
-                    prompt("請複製名片網址：",
-                        window.location.href);
+
+                    prompt("請複製名片網址：", cardUrl);
+
                 }
+
             }
         }
     </script>
 
 </body>
 </html>
-V0.2 FUNCTIONAL BETA
