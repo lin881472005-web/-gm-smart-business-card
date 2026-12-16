@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#101010">
+
+    <title>林健富 VANCE LIN｜巨匠建設</title>
+
+    <style>
+        :root {
+            --gold: #b9a17a;
+            --gold-light: #d8c6a5;
+            --background: #101010;
+            --card: #1c1c1c;
+            --text: #f5f5f5;
+            --muted: #aaaaaa;
+            --line: #06c755;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            padding: 24px 16px;
+            background: radial-gradient(
+                ellipse at top,
+                #29251e 0%,
+                #101010 65%
+            );
+            color: var(--text);
+            font-family: "Microsoft JhengHei",
+                         "PingFang TC",
+                         Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 420px;
+            padding: 28px 24px;
+            background: var(--card);
+            border: 1px solid var(--gold);
+            border-radius: 24px;
+            box-shadow: 0 15px 50px rgba(0,0,0,.4);
+            text-align: center;
+            animation: fadeIn .6s ease;
+        }
+
+        .logo-panel {
+            width: 116px;
+            height: 116px;
+            margin: 0 auto 24px;
+            padding: 10px;
+            background: #f5f5f5;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .avatar {
+            display: block;
+            width: 144px;
+            height: 144px;
+            margin: 0 auto 22px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: 5px;
+        }
+
+        .english-name {
+            margin-top: 8px;
+            color: var(--gold-light);
+            font-size: 15px;
+            letter-spacing: 4px;
+        }
+
+        .position {
+            margin-top: 16px;
+            font-size: 18px;
+            color: var(--gold);
+        }
+
+        .company {
+            margin-top: 8px;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .divider {
+            height: 1px;
+            margin: 26px 0;
+            background: linear-gradient(
+                to right,
+                transparent,
+                var(--gold),
+                transparent
+            );
+        }
+
+        .button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: 100%;
+            min-height: 52px;
+            margin: 12px 0;
+            padding: 14px;
+            border: 1px solid #444444;
+            border-radius: 12px;
+            background: #282828;
+            color: var(--text);
+            font-size: 15px;
+            font-family: inherit;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background .2s,
+                        transform .2s;
+        }
+
+        .button:hover {
+            background: #383838;
+        }
+
+        .button:active {
+            transform: scale(.98);
+        }
+
+        .button:focus-visible {
+            outline: 2px solid var(--gold-light);
+            outline-offset: 3px;
+        }
+
+        .primary {
+            background: var(--gold);
+            color: #101010;
+            font-weight: bold;
+            border-color: var(--gold);
+        }
+
+        .primary:hover {
+            background: var(--gold-light);
+        }
+
+        .line-button {
+            border-color: var(--line);
+            color: var(--line);
+        }
+
+        .icon {
+            width: 20px;
+            height: 20px;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 1.7;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            flex-shrink: 0;
+        }
+
+        .footer {
+            margin-top: 28px;
+            padding-top: 20px;
+            border-top: 1px solid #333333;
+            color: #aaaaaa;
+            font-size: 11px;
+            letter-spacing: 2px;
+            line-height: 1.8;
+        }
+
+        .version {
+            margin-top: 8px;
+            color: #888888;
+            font-size: 10px;
+            letter-spacing: 1px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                padding: 24px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="card">
+
+        <div class="logo-panel">
+            <img class="logo"
+                 src="../logo.png"
+                 alt="巨匠建設公司標誌">
+        </div>
+
+        <img class="avatar"
+             src="../avatar.png"
+             alt="林健富商務插畫頭像">
+
+        <h1>林健富</h1>
+
+        <div class="english-name">
+            VANCE LIN
+        </div>
+
+        <div class="position">
+            客服主任
+        </div>
+
+        <div class="company">
+            巨匠建設事業開發股份有限公司
+        </div>
+
+        <div class="divider"></div>
+
+        <a class="button primary"
+           href="../vcard/vance-lin-company.vcf">
+
+            <svg class="icon" viewBox="0 0 24 24"
+                 aria-hidden="true">
+                <circle cx="10" cy="7" r="4"/>
+                <path d="M2 21v-2a8 8 0 0 1 16 0v2"/>
+                <path d="M20 8v6M17 11h6"/>
+            </svg>
+
+            儲存聯絡人
+        </a>
+
+        <a class="button"
+           href="tel:+88647521127">
+
+            <svg class="icon" viewBox="0 0 24 24"
+                 aria-hidden="true">
+                <path d="M4 3h4l2 5-3 2
+                         a15 15 0 0 0 7 7l2-3
+                         5 2v4
+                         c-10 3-20-7-17-17z"/>
+            </svg>
+
+            撥打公司電話
+        </a>
+
+        <a class="button line-button"
+           href="https://line.me/R/ti/p/@fyd2951d"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <svg class="icon" viewBox="0 0 24 24"
+                 aria-hidden="true">
+                <path d="M21 11a9 9 0 1 0-9 9
+                         h1l-1 3 6-5
+                         a8 8 0 0 0 3-7z"/>
+            </svg>
+
+            公司官方 LINE 客服
+        </a>
+
+        <a class="button"
+           href="https://www.g-m.com.tw/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <svg class="icon" viewBox="0 0 24 24"
+                 aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <ellipse cx="12" cy="12"
+                         rx="4" ry="10"/>
+                <path d="M2 12h20"/>
+            </svg>
+
+            公司官方網站
+        </a>
+
+        <a class="button"
+           href="https://www.google.com/maps/search/?api=1&amp;query=彰化縣彰化市彰鹿路四巷1號"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <svg class="icon" viewBox="0 0 24 24"
+                 aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12
+                         S4 16 4 10a8 8 0 1 1 16 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+            </svg>
+
+            公司位置導航
+        </a>
+
+        <button class="button"
+                type="button"
+                onclick="shareCard()">
+
+            <svg class="icon" viewBox="0 0 24 24"
+                 aria-hidden="true">
+                <circle cx="18" cy="5" r="3"/>
+                <circle cx="6" cy="12" r="3"/>
+                <circle cx="18" cy="19" r="3"/>
+                <path d="M9 10l6-3M9 14l6 3"/>
+            </svg>
+
+            分享智慧名片
+        </button>
+<details style="margin: 12px 0;">
+
+    <summary class="button"
+             style="list-style: none;">
+
+        <svg class="icon"
+             viewBox="0 0 24 24"
+             aria-hidden="true">
+
+            <rect x="3" y="3" width="7" height="7"/>
+            <rect x="14" y="3" width="7" height="7"/>
+            <rect x="3" y="14" width="7" height="7"/>
+            <path d="M14 14h3v3h4v4h-7v-7"/>
+            <path d="M6 6h1M17 6h1M6 17h1"/>
+
+        </svg>
+
+        顯示／收合名片 QR Code
+
+    </summary>
+
+    <div style="
+        padding: 20px;
+        margin-top: 12px;
+        border: 1px solid #b9a17a;
+        border-radius: 16px;
+        background: #202020;
+        text-align: center;">
+
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA4QAAAOEAQAAAADRNcKWAAAE2ElEQVR42u3dS47cIBQFUF7Uc3sH2f+yegd4BWTg37OhOhmVS8ph1C5/jtRMruAB0cp72/KrvLsRiUQikUgkEolEIpFIJBKJRCKRSCQSiUQikUgkEolPiaUdrbs1HTem7W5rdXvjfPf2xvnw6FOtVf1IJBKJRCLxAfFMI3t+iZjzAxG/WytliWitllLKErG9Vo/cVMef0o9EIpFIJBLf275u17Elnpp+a2WJ9bfY/mrp4VaWKK1M7bhbX39KPxKJRCKRSHws5/zQliitLPMee/4aj/QjkUgkEonET84522DN+te8xplYx27+OdjoRyKRSCQSiR+Rc0bbBu6ZppVIweYyjRXDjKQfiUQikUgkfoq4RGprxFkLj6fWzorkXJt8rq2arpXL/af0I5FIJBKJxPe2NJ4zHn/Za3G2qpzzshyzWn25TtOPRCKRSCQSHxcv++fcFoNP161z2qul4pcNc/K68toZ9s8hEolEIpH4hNja9zFbNR+B5YwuyzEBtUTkKLRvonP71O0r+pFIJBKJROKzYi7NiYgzxETM3baBW5taa+372DvwDDvD3Qb1I5FIJBKJxDe1bj6qP+Mhz2rVI9j081vdqRDnpXMfiEQikUgkvl28rCtf5nQRx29bzXFZI86+ic56WVPNcfivEolEIpFI/CBxWF+8jcTUNdjcx2lyG43itOO32n3eeA6RSCQSicQnck530vg0mK2q19dqF2y6imTzVkQikUgkEh/POaN6mpxVyquw89cBITmHSCQSiUTiB8xbjQZmbsEmz1bVPJ6T23QdH5JziEQikUgkPplz+kjycs1UTkH5K2ceqoOpLTmHSCQSiUTiYzmnr88Zl+bUV2XJJU9ZWVdOJBKJRCLxUbE/3+o8kXyJdIxVPq98amVbhD7VdTX5LfLkpef6kUgkEolE4jPisD6nu1sH4zS1G9TJ707XDQTNWxGJRCKRSHw853RFxnVLLV0x8iXddA+3V2eAyjlEIpFIJBKfyDl1UFD888Y6twMhyqsxHvU5RCKRSCQSn8w5+bIOKohfbAzYPVy7lejGc4hEIpFIJD5dh7zMe1XxfoxVK6XcK41H9cVxnHQV9zf2emX9SCQSiUQi8c1ttJPxaD/k8e7Go+muyflWRCKRSCQSPy7n9DsBdvNRbXCs59St1RpnHzmHSCQSiUTikznnh22Pp25349vy8R9ij/EcIpFIJBKJbxe/7rHn2B0wl+FMtUTaLLCUfQPB22vLXMr63JZ41sKdUJ9DJBKJRCLxI/ZDbuky0qbIpaQQE0cA6pLRnmnimpv0I5FIJBKJxMfEuLd5K7SJmLe7awBKRTrf23Pnje1T8/HZqbV8qR+JRCKRSCS+qV3mrdLsUp63amkUZ5+32iel8plX5/RUHsBZZv1IJBKJRCLxE+pz4sfEc8tDe1XO8cASJdfn3JKRfiQSiUQikfhp4m0D5FKWPFuVH7mt2qr+q0QikUgkEp8Tv/71wW1M5tzd+KwvPpdVrY9cC4+X0I9EIpFIJBI/Y135rU3t9WV0d2uao7odHKEfiUQikUgkPiguebXVmlXWv5aI/MhcSsTvY2bqvLtFoRYREeatiEQikUgkPipGezO46EcikUgkEolEIpFIJBKJRCKRSCQSiUQikUgkEolE4v8j/gEtmWALiOCdpgAAAABJRU5ErkJggg=="
+             alt="智慧名片 QR Code"
+             width="220"
+             height="220"
+             style="
+                display: block;
+                width: 100%;
+                max-width: 220px;
+                height: auto;
+                margin: 0 auto;
+                background: #ffffff;
+                border-radius: 8px;">
+
+        <p style="
+            color: #d8c6a5;
+            font-size: 14px;
+            margin: 16px 0 4px;">
+
+            掃描 QR Code 取得智慧名片
+
+        </p>
+
+        <p style="
+            color: #aaaaaa;
+            font-size: 11px;
+            margin: 0;">
+
+            SCAN TO CONNECT
+
+        </p>
+
+    </div>
+
+</details>
+        <footer class="footer">
+            GM SMART BUSINESS CARD
+
+            <div class="version">
+              公司電話版｜V0.4.1
+            </div>
+        </footer>
+
+    </main>
+
+    <script>
+        async function shareCard() {
+
+            const cardUrl =
+                "https://lin881472005-web.github.io/-gm-smart-business-card/company/";
+
+            try {
+                if (navigator.share) {
+
+                    await navigator.share({
+                        title: "林健富 VANCE LIN｜巨匠建設",
+                        text: "巨匠建設客服主任智慧名片",
+                        url: cardUrl
+                    });
+
+                } else if (navigator.clipboard) {
+
+                    await navigator.clipboard.writeText(cardUrl);
+                    alert("名片網址已複製。");
+
+                } else {
+
+                    prompt("請複製名片網址：", cardUrl);
+
+                }
+
+            } catch (error) {
+
+                if (error.name !== "AbortError") {
+                    prompt("請複製名片網址：", cardUrl);
+                }
+
+            }
+        }
+    </script>
+
+</body>
+</html>
